@@ -61,30 +61,8 @@
     <appear>
       <rect fill="none" height="50" stroke="#000000" width="220" x="50" y="50"/>
       <circ-anchor facing="east" x="50" y="60"/>
-      <circ-port dir="in" pin="120,170" x="50" y="60"/>
-      <circ-port dir="in" pin="120,230" x="50" y="70"/>
-      <circ-port dir="out" pin="570,160" x="50" y="80"/>
-      <circ-port dir="out" pin="570,210" x="50" y="90"/>
     </appear>
-    <comp lib="0" loc="(120,170)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="A"/>
-    </comp>
-    <comp lib="0" loc="(120,230)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="B"/>
-    </comp>
-    <comp lib="0" loc="(570,160)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(570,210)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="1" loc="(240,190)" name="AND Gate"/>
-    <comp lib="1" loc="(370,410)" name="AND Gate"/>
-    <comp lib="1" loc="(480,330)" name="XOR Gate"/>
+    <comp loc="(750,180)" name="FullAdder_1bit"/>
   </circuit>
   <circuit name="FullAdder_1bit">
     <a name="appearance" val="logisim_evolution"/>
@@ -533,5 +511,60 @@
     <wire from="(950,160)" to="(950,320)"/>
     <wire from="(950,320)" to="(1200,320)"/>
     <wire from="(970,130)" to="(1100,130)"/>
+  </circuit>
+  <circuit name="Comparator_18bit">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Comparator_18bit"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(330,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="0" loc="(350,240)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+      <a name="bit16" val="1"/>
+      <a name="bit17" val="1"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="0"/>
+      <a name="bit9" val="1"/>
+      <a name="fanout" val="18"/>
+      <a name="incoming" val="18"/>
+    </comp>
+    <comp lib="0" loc="(530,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="0" loc="(660,310)" name="Splitter">
+      <a name="fanout" val="18"/>
+      <a name="incoming" val="18"/>
+    </comp>
+    <comp lib="0" loc="(740,370)" name="Constant"/>
+    <comp lib="1" loc="(620,350)" name="NOT Gate">
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="9" loc="(225,268)" name="Text">
+      <a name="text" val="OP1"/>
+    </comp>
+    <comp lib="9" loc="(420,340)" name="Text">
+      <a name="text" val="OP2"/>
+    </comp>
+    <comp loc="(770,330)" name="Adder_18bit"/>
+    <wire from="(330,240)" to="(350,240)"/>
+    <wire from="(530,350)" to="(590,350)"/>
+    <wire from="(620,350)" to="(770,350)"/>
+    <wire from="(740,370)" to="(770,370)"/>
+    <wire from="(770,350)" to="(780,350)"/>
   </circuit>
 </project>
