@@ -1516,7 +1516,7 @@ dd97 161d2 2618 3e504 36904 2a6be 6e89 32e4
     </comp>
     <comp loc="(420,140)" name="Adder_6bit"/>
     <comp loc="(700,160)" name="Adder_6bit"/>
-  <circuit name="ALU_old">
+  </circuit>
   <circuit name="ALU_old">
     <a name="appearance" val="logisim_evolution"/>
     <a name="circuit" val="ALU_old"/>
