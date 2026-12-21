@@ -17,17 +17,27 @@ I_TYPES = {
 }
 
 MEM_TYPES = {
-    "LD": "1000",
-    "ST": "1001",
+    "LD": "1101",
+    "ST": "1111",
 }
 
-# Branch n, z, p bits (PDF requirement)
+# Branch n, z, p bits (PDF requirement). Not stored in the instruction word:
+# the distinct branch opcode implies them; the control unit uses these values.
 BRANCH_NZP = {
     "BEQ": "010",
     "BLT": "100",
     "BGT": "001",
     "BLE": "110",
     "BGE": "011",
+}
+
+# Distinct 4-bit opcode for every branch instruction (according to Excel)
+BRANCH_OPCODE = {
+    "BGT": "1001",
+    "BEQ": "1010",
+    "BGE": "1011",
+    "BLT": "1100",
+    "BLE": "1110",
 }
 
 
@@ -99,17 +109,16 @@ def assemble_line(line: str, line_no: int) -> str:
     elif mnemonic == "JUMP":
         if len(args) != 1:
             raise ValueError(f"Line {line_no}: JUMP expects 1 argument (ADDR)")
-        binary = "1010" + int_to_bin(args[0], bits=14, signed=True)
+        binary = "1000" + int_to_bin(args[0], bits=14, signed=True)
 
     elif mnemonic in BRANCH_NZP:
         if len(args) != 3:
             raise ValueError(f"Line {line_no}: {mnemonic} expects 3 arguments (OP1, OP2, ADDR)")
         binary = (
-            "1100"
+            BRANCH_OPCODE[mnemonic]
             + parse_reg(args[0])
             + parse_reg(args[1])
-            + BRANCH_NZP[mnemonic]
-            + int_to_bin(args[2], bits=3, signed=True)
+            + int_to_bin(args[2], bits=6, signed=True)  # 6-bit PC-relative offset
         )
 
     else:
