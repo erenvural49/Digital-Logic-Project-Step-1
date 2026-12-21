@@ -58,11 +58,224 @@
     <a name="circuit" val="main"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1020,870)" name="Tunnel">
+      <a name="label" val="JMP12"/>
+      <a name="width" val="12"/>
+    </comp>
+    <comp lib="0" loc="(1200,330)" name="Tunnel">
+      <a name="label" val="INST_18"/>
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="0" loc="(160,930)" name="Tunnel">
+      <a name="label" val="PC_OUT_12"/>
+      <a name="width" val="12"/>
+    </comp>
+    <comp lib="0" loc="(350,1180)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ADDR10"/>
+      <a name="width" val="10"/>
+    </comp>
+    <comp lib="0" loc="(360,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="IMM6_BR6"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(360,1260)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="IMM6_BR6"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(400,920)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="INST_18"/>
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="0" loc="(440,1090)" name="Bit Extender">
+      <a name="in_width" val="6"/>
+      <a name="out_width" val="18"/>
+    </comp>
+    <comp lib="0" loc="(440,1180)" name="Bit Extender">
+      <a name="in_width" val="10"/>
+      <a name="out_width" val="12"/>
+      <a name="type" val="zero"/>
+    </comp>
+    <comp lib="0" loc="(440,1260)" name="Bit Extender">
+      <a name="in_width" val="6"/>
+      <a name="out_width" val="12"/>
+    </comp>
+    <comp lib="0" loc="(480,1090)" name="Tunnel">
+      <a name="label" val="IMM_18"/>
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="0" loc="(490,1180)" name="Tunnel">
+      <a name="label" val="MEM_ADDR_12"/>
+      <a name="width" val="12"/>
+    </comp>
+    <comp lib="0" loc="(500,1260)" name="Tunnel">
+      <a name="label" val="BRANCH_OFFSET_12"/>
+      <a name="width" val="12"/>
+    </comp>
+    <comp lib="0" loc="(540,920)" name="Splitter">
+      <a name="bit0" val="none"/>
+      <a name="bit1" val="none"/>
+      <a name="bit10" val="2"/>
+      <a name="bit11" val="2"/>
+      <a name="bit12" val="2"/>
+      <a name="bit13" val="2"/>
+      <a name="bit14" val="3"/>
+      <a name="bit15" val="3"/>
+      <a name="bit16" val="3"/>
+      <a name="bit17" val="3"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="fanout" val="4"/>
+      <a name="incoming" val="18"/>
+    </comp>
+    <comp lib="0" loc="(600,770)" name="Tunnel">
+      <a name="label" val="SRC2"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(600,810)" name="Tunnel">
+      <a name="label" val="SRC1"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(600,850)" name="Tunnel">
+      <a name="label" val="DST"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(600,890)" name="Tunnel">
+      <a name="label" val="Opcode"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(700,920)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="none"/>
+      <a name="bit11" val="none"/>
+      <a name="bit12" val="none"/>
+      <a name="bit13" val="none"/>
+      <a name="bit14" val="none"/>
+      <a name="bit15" val="none"/>
+      <a name="bit16" val="none"/>
+      <a name="bit17" val="none"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="none"/>
+      <a name="bit7" val="none"/>
+      <a name="bit8" val="none"/>
+      <a name="bit9" val="none"/>
+      <a name="fanout" val="1"/>
+      <a name="incoming" val="18"/>
+    </comp>
+    <comp lib="0" loc="(730,870)" name="Tunnel">
+      <a name="label" val="IMM6_BR6"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(850,330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="PC_OUT_12"/>
+      <a name="width" val="12"/>
+    </comp>
+    <comp lib="0" loc="(860,920)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="none"/>
+      <a name="bit11" val="none"/>
+      <a name="bit12" val="none"/>
+      <a name="bit13" val="none"/>
+      <a name="bit14" val="none"/>
+      <a name="bit15" val="none"/>
+      <a name="bit16" val="none"/>
+      <a name="bit17" val="none"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="0"/>
+      <a name="bit9" val="0"/>
+      <a name="fanout" val="1"/>
+      <a name="incoming" val="18"/>
+    </comp>
+    <comp lib="0" loc="(890,870)" name="Tunnel">
+      <a name="label" val="ADDR10"/>
+      <a name="width" val="10"/>
+    </comp>
+    <comp lib="0" loc="(990,920)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="0"/>
+      <a name="bit11" val="0"/>
+      <a name="bit12" val="none"/>
+      <a name="bit13" val="none"/>
+      <a name="bit14" val="none"/>
+      <a name="bit15" val="none"/>
+      <a name="bit16" val="none"/>
+      <a name="bit17" val="none"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="0"/>
+      <a name="bit9" val="0"/>
+      <a name="fanout" val="1"/>
+      <a name="incoming" val="18"/>
+    </comp>
+    <comp lib="5" loc="(440,890)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="IR"/>
+      <a name="width" val="18"/>
+    </comp>
+    <comp lib="5" loc="(70,900)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="PC"/>
+      <a name="width" val="12"/>
+    </comp>
     <comp loc="(1140,170)" name="Data_Memory"/>
     <comp loc="(1140,330)" name="Instruction_Memory"/>
     <comp loc="(1140,410)" name="ALU"/>
     <comp loc="(810,180)" name="Comparator_18bit_v2"/>
     <comp loc="(820,410)" name="RegisterFile"/>
+    <wire from="(1010,870)" to="(1010,910)"/>
+    <wire from="(1010,870)" to="(1020,870)"/>
+    <wire from="(1140,330)" to="(1200,330)"/>
+    <wire from="(130,930)" to="(160,930)"/>
+    <wire from="(350,1180)" to="(400,1180)"/>
+    <wire from="(360,1090)" to="(400,1090)"/>
+    <wire from="(360,1260)" to="(400,1260)"/>
+    <wire from="(400,920)" to="(440,920)"/>
+    <wire from="(440,1090)" to="(480,1090)"/>
+    <wire from="(440,1180)" to="(490,1180)"/>
+    <wire from="(440,1260)" to="(500,1260)"/>
+    <wire from="(500,920)" to="(540,920)"/>
+    <wire from="(540,920)" to="(700,920)"/>
+    <wire from="(560,770)" to="(560,880)"/>
+    <wire from="(560,770)" to="(600,770)"/>
+    <wire from="(560,890)" to="(570,890)"/>
+    <wire from="(560,900)" to="(580,900)"/>
+    <wire from="(560,910)" to="(590,910)"/>
+    <wire from="(570,810)" to="(570,890)"/>
+    <wire from="(570,810)" to="(600,810)"/>
+    <wire from="(580,850)" to="(580,900)"/>
+    <wire from="(580,850)" to="(600,850)"/>
+    <wire from="(590,890)" to="(590,910)"/>
+    <wire from="(590,890)" to="(600,890)"/>
+    <wire from="(700,920)" to="(860,920)"/>
+    <wire from="(710,910)" to="(720,910)"/>
+    <wire from="(720,870)" to="(720,910)"/>
+    <wire from="(720,870)" to="(730,870)"/>
+    <wire from="(850,330)" to="(920,330)"/>
+    <wire from="(860,920)" to="(990,920)"/>
+    <wire from="(880,870)" to="(880,910)"/>
+    <wire from="(880,870)" to="(890,870)"/>
   </circuit>
   <circuit name="registerBox">
     <a name="appearance" val="logisim_evolution"/>
@@ -1539,10 +1752,10 @@ dd97 161d2 2618 3e504 36904 2a6be 6e89 32e4
     <comp lib="2" loc="(860,320)" name="Multiplexer">
       <a name="width" val="12"/>
     </comp>
-    <comp lib="9" loc="(1022,129)" name="Text">
+    <comp lib="9" loc="(1020,125)" name="Text">
       <a name="text" val="Target Pc address"/>
     </comp>
-    <comp lib="9" loc="(586,171)" name="Text">
+    <comp lib="9" loc="(585,170)" name="Text">
       <a name="text" val="Pc+1 "/>
     </comp>
     <comp loc="(1160,180)" name="Adder_12bit"/>
